@@ -1,0 +1,59 @@
+.contact {
+    width: 100%;
+}
+
+/* Header */
+.contact-header {
+    text-align: center;
+    font-size: 24px;
+    padding-top: 40px;
+    border-top: 1px solid #ddd;
+}
+
+/* Content */
+.contact-content {
+    margin: 40px 0 110px;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.contact-image {
+    width: 100%;
+    max-width: 480px;
+}
+
+/* Details */
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: flex-start;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #555;
+}
+
+.text {
+    color: #777;
+    line-height: 1.5;
+}
+
+/* Button */
+.contact-btn {
+    border: 1px solid black;
+    padding: 14px 32px;
+    font-size: 14px;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    background: black;
+    color: white;
+}

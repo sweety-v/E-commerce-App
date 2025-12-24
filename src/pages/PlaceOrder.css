@@ -1,0 +1,85 @@
+.placeorder-container {
+    display: flex;
+    gap: 40px;
+    padding: 40px 0;
+    min-height: 80vh;
+    border-top: 1px solid #ddd;
+}
+
+.delivery-form {
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-title {
+    margin-bottom: 10px;
+}
+
+.delivery-form input {
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+.order-summary {
+    min-width: 320px;
+}
+
+.payment-section {
+    margin-top: 40px;
+}
+
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.method {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid #ccc;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+.method span {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #666;
+    border-radius: 50%;
+}
+
+.method span.active {
+    background: #22c55e;
+}
+
+.method img {
+    height: 22px;
+}
+
+.method p {
+    color: #555;
+    font-size: 14px;
+}
+
+.placeorder-btn {
+    margin-top: 30px;
+    background: black;
+    color: white;
+    padding: 12px 40px;
+    border: none;
+    cursor: pointer;
+    float: right;
+}

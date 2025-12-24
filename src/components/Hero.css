@@ -1,0 +1,158 @@
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    /* flex-col */
+    border: 1px solid #9ca3af;
+    /* border border-gray-400 */
+}
+
+/* sm:flex-row → horizontal on screens ≥ 640px */
+@media (min-width: 640px) {
+    .hero-container {
+        flex-direction: row;
+        /* sm:flex-row */
+    }
+}
+
+/* Hero left container */
+.hero-left {
+    width: 100%;
+    /* w-full */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 2.5rem;
+    /* py-10 */
+    padding-bottom: 2.5rem;
+}
+
+@media (min-width: 640px) {
+
+    /* sm:w-1/2 */
+    .hero-left {
+        width: 50%;
+        padding-top: 0;
+        /* sm:py-0 */
+        padding-bottom: 0;
+    }
+}
+
+/* Hero text container */
+.hero-text {
+    color: #414141;
+    /* text-[#414141] */
+}
+
+/* BESTSELLERS row */
+.hero-bestsellers {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    /* gap-2 */
+}
+
+.line-small {
+    width: 2rem;
+    /* w-8 */
+    height: 2px;
+    /* h-[2px] */
+    background-color: #414141;
+    /* bg-[#414141] */
+}
+
+@media (min-width: 768px) {
+
+    /* md:w-11 */
+    .line-small {
+        width: 2.75rem;
+    }
+}
+
+.bestsellers-text {
+    font-weight: 500;
+    /* font-medium */
+    font-size: 0.875rem;
+    /* text-sm */
+    margin: 0;
+    /* remove default margin */
+    color: #414141;
+
+}
+
+@media (min-width: 768px) {
+
+    /* md:text-base */
+    .bestsellers-text {
+        font-size: 1rem;
+    }
+}
+
+/* Hero title */
+.hero-title {
+    font-size: 1.875rem;
+    /* text-3xl */
+    line-height: 2.25rem;
+    /* leading-relaxed */
+    margin: 0;
+    /* remove default margin */
+}
+
+@media (min-width: 640px) {
+
+    /* sm:py-3 */
+    .hero-title {
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    /* lg:text-5xl */
+    .hero-title {
+        font-size: 3rem;
+        line-height: 3.5rem;
+        /* adjust proportionally */
+    }
+}
+
+/* SHOP NOW row */
+.hero-shop {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    /* gap-2 */
+
+    margin-top: 0.5rem;
+    /* optional small spacing below h1 */
+}
+
+.shop-text {
+    font-weight: 600;
+    /* font-semibold */
+    font-size: 0.875rem;
+    /* text-sm */
+    margin: 0;
+    color: #414141;
+}
+
+@media (min-width: 768px) {
+
+    /* md:text-base */
+    .shop-text {
+        font-size: 1rem;
+    }
+}
+
+.hero-image {
+    width: 100%;
+    /* w-full */
+}
+
+@media (min-width: 640px) {
+
+    /* sm:w-1/2 */
+    .hero-image {
+        width: 50%;
+    }
+}

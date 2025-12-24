@@ -1,0 +1,58 @@
+/* text-center */
+.newsletter-wrapper {
+    text-align: center;
+}
+
+/* text-2xl font-medium text-gray-800 */
+.newsletter-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #1f2937;
+}
+
+/* text-gray-400 mt-3 */
+.newsletter-text {
+    color: #9ca3af;
+    margin-top: 0.75rem;
+}
+
+/* w-full sm:w-1/2 flex items-center gap-3 mx-auto my-6 */
+.newsletter-form {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 1.5rem auto;
+}
+
+/* sm:w-1/2 */
+@media (min-width: 640px) {
+    .newsletter-form {
+        width: 50%;
+    }
+}
+
+/* w-full sm:flex-1 outline-none */
+.newsletter-input {
+    width: 100%;
+    outline: none;
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+}
+
+/* sm:flex-1 */
+@media (min-width: 640px) {
+    .newsletter-input {
+        flex: 1;
+    }
+}
+
+/* bg-black text-white text-xs px-10 py-4 */
+.newsletter-button {
+    background-color: #000;
+    color: #fff;
+    font-size: 0.75rem;
+    padding: 1rem 2.5rem;
+    border: none;
+    cursor: pointer;
+}

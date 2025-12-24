@@ -1,0 +1,28 @@
+.container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* sm (≥640px) */
+@media (min-width: 640px) {
+    .container {
+        padding-left: 5vw;
+        padding-right: 5vw;
+    }
+}
+
+/* md (≥768px) */
+@media (min-width: 768px) {
+    .container {
+        padding-left: 7vw;
+        padding-right: 7vw;
+    }
+}
+
+/* lg (≥1024px) */
+@media (min-width: 1024px) {
+    .container {
+        padding-left: 9vw;
+        padding-right: 9vw;
+    }
+}

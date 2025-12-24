@@ -1,0 +1,167 @@
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    font-weight: 500;
+}
+
+.logo {
+    width: 144px;
+}
+
+/* ===== MENU ===== */
+.menu {
+    display: none;
+    gap: 20px;
+    font-size: 14px;
+    color: #374151;
+}
+
+@media (min-width: 640px) {
+    .menu {
+        display: flex;
+    }
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* underline hidden by default */
+.underline {
+    width: 50%;
+    height: 2px;
+    background-color: #374151;
+    margin-top: 4px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* ONLY ACTIVE LINK SHOWS UNDERLINE */
+.menu-item.active .underline {
+    opacity: 1;
+}
+
+/* ===== ICONS ===== */
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.icon {
+    width: 20px;
+    cursor: pointer;
+}
+
+/* ===== PROFILE DROPDOWN ===== */
+.profile {
+    position: relative;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    padding-top: 16px;
+}
+
+.profile:hover .dropdown {
+    display: block;
+}
+
+.dropdown-box {
+    width: 144px;
+    background: #f1f5f9;
+    padding: 12px 20px;
+    border-radius: 6px;
+    color: #6b7280;
+}
+
+.dropdown-box p {
+    cursor: pointer;
+    margin-bottom: 6px;
+}
+
+.dropdown-box p:hover {
+    color: black;
+}
+
+/* ===== CART ===== */
+.cart {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    right: -4px;
+    bottom: -4px;
+    width: 16px;
+    height: 16px;
+    background: black;
+    color: white;
+    font-size: 8px;
+    text-align: center;
+    line-height: 16px;
+    border-radius: 50%;
+}
+
+/* ===== MOBILE ===== */
+.mobile-only {
+    display: block;
+}
+
+@media (min-width: 640px) {
+    .mobile-only {
+        display: none;
+    }
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 0;
+    background: white;
+    overflow: hidden;
+    transition: width 0.3s ease;
+    z-index: 50;
+}
+
+.sidebar.open {
+    width: 100%;
+}
+
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    color: #4b5563;
+}
+
+.back {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.back img {
+    height: 16px;
+    transform: rotate(180deg);
+}
+
+.sidebar-content a {
+    padding: 12px 0 12px 24px;
+    border-top: 1px solid #e5e7eb;
+    text-decoration: none;
+    color: inherit;
+}

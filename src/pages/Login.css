@@ -1,0 +1,73 @@
+.login-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 380px;
+    margin: auto;
+    margin-top: 60px;
+    gap: 16px;
+    color: #333;
+}
+
+/* Header */
+.login-header {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.login-title {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.login-header hr {
+    width: 32px;
+    height: 2px;
+    background-color: #333;
+    border: none;
+}
+
+/* Inputs */
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #333;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Links */
+.login-links {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-top: -6px;
+}
+
+.login-links p {
+    cursor: pointer;
+    color: #555;
+}
+
+.login-links p:hover {
+    text-decoration: underline;
+}
+
+/* Button */
+.login-form button {
+    background-color: black;
+    color: white;
+    padding: 10px 32px;
+    margin-top: 12px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    opacity: 0.9;
+}

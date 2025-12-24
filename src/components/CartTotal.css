@@ -1,0 +1,35 @@
+.cart-total {
+    width: 100%;
+}
+
+.cart-total-title {
+    font-size: 24px;
+}
+
+.cart-total-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.row p {
+    color: #444;
+}
+
+.total p {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+}

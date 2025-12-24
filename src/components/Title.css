@@ -1,0 +1,44 @@
+/* container */
+.title-row {
+    display: inline-flex;
+    /* inline-flex */
+    align-items: center;
+    /* items-center */
+    gap: 0.5rem;
+    /* gap-2 */
+    margin-bottom: 0.75rem;
+    /* mb-3 */
+}
+
+/* text-grey-500 */
+.title-text {
+    color: #6b7280;
+    margin: 0;
+}
+
+/* text-gray-700 font-medium */
+.title-highlight {
+    color: #374151;
+    font-weight: 400;
+}
+
+/* line */
+.title-line {
+    width: 1rem;
+    /* w-8 */
+    height: 1px;
+    /* h-[1px] */
+    background-color: #374151;
+    /* bg-gray-700 */
+}
+
+@media (min-width: 640px) {
+
+    /* sm */
+    .title-line {
+        width: 3rem;
+        /* sm:w-12 */
+        height: 2px;
+        /* sm:h-[2px] */
+    }
+}
